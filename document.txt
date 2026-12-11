@@ -1,0 +1,18 @@
+faceProto = os.path.join(base_path, "opencv_face_detector.pbtxt")
+faceModel = os.path.join(base_path, "opencv_face_detector_uint8.pb")
+
+ageProto = os.path.join(base_path, "age_deploy.prototxt")
+ageModel = os.path.join(base_path, "age_net.caffemodel")
+
+genderProto = os.path.join(base_path, "gender_deploy.prototxt")
+genderModel = os.path.join(base_path, "gender_net.caffemodel")
+
+MODEL_MEAN_VALUES = (78.4263377603, 87.7689143744, 144.895847746)
+ageList = ['(0-2)', '(4-6)', '(8-12)', '(15-20)', '(25-32)', '(32-38)', '(38-43)', '(43-48)', '(48-53)', '(53-60)', '(60-100)']
+genderList = ['Male', 'Female']
+
+
+
+
+
+face = frame[max(0,bbox[1]-padding):min(bbox[3]+padding,frame.shape[0]-1),max(0,bbox[0]-padding):min(bbox[2]+padding,frame.shape[1]-1)]
